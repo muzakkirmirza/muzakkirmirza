@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>I am full stack intern specialize in front end development.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
@@ -50,4 +50,4 @@
 
 <p align="center"><sub>Muzakkir Mirza</sub></p>
 
-<p align="center"><sub>Muzakkir Mirza · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=muzakkirmirza">GitSkins</a></sub></p>
+<p align="center"><sub>Muzakkir Mirza · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56"></a>  <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=muzakkirmirza"></a></sub></p>
